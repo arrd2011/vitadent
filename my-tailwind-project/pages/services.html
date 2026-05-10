@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!--Poppins-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!--Inter-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../dist/output.css">
+</head>
+<body class="bg-slate-50">
+    <header class="bg-cyan-500 flex flex-row justify-around items-center">
+        <div class="p-2">
+            <img src="../images/vita_dent-transparent.png" alt="vita dent logo" class="h-14 cursor-pointer">
+        </div>
+        <ul class="hidden md:flex md:flex-row gap-5 relative bg-cyan-500">
+            <li><a href="../index.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Faqja Kryesore</a></li>
+            <li><a href="about.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Rreth Nesh</a></li>
+            <li><a href="contact.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Kontakti</a></li>
+            <li><a href="services.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Sherbimet</a></li>
+        </ul>
+        <h1 class="block md:hidden text-white text-5xl rounded-2xl" id="btn">&#9776;</h1>
+    </header>
+    <ul class="hidden flex-col items-center justify-start md:hidden gap-5 relative pt-3 h-full bg-cyan-500 text-xl" id="menu">
+        <li><a href="../index.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Faqja Kryesore</a></li>
+        <li><a href="about.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Rreth Nesh</a></li>
+        <li><a href="contact.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Kontakti</a></li>
+        <li><a href="services.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Sherbimet</a></li>
+    </ul>
+    <section class="flex flex-col justify-center items-center gap-5 p-4">
+            <h1 class="text-6xl text-cyan-500 font-[Poppins] font-semibold mt-10">Sherbimet e Ofruara</h1>
+        <article class="grid grid-cols-1 md:grid-cols-3  gap-2">
+            <article class="bg-cyan-500 p-5 rounded-2xl ">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Nxerrje me sprej</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">10$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Nxerrje me anestezion</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">20$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Helio PB</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">25$</p>
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Mbushje kanali</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">15$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Incizion</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">10$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Vendosja e fisurave</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">10$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Mbushje me glassionomer</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">10$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Sherim me COOH</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">10$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Proteze parciale</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">150$</p>   
+            </article class="bg-cyan-500 p-5 rounded-2xl">
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Proteze totale</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">150$</p>
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Proteze skeletike</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">250$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Porcelan metal</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">70$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Porcelan zirkon</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">120$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">Full zirkon</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">160$</p>   
+            </article>
+            <article class="bg-cyan-500 p-5 rounded-2xl">
+                <h1 class="font-[Poppins] text-white font-semibold text-2xl">E-max porcelan</h1>
+                <p class="font-[Inter] text-white font-semibold text-xl">200$</p>   
+            </article>
+        </article>
+    </section>
+    <footer class="flex flex-col items-center justify-center bg-cyan-500">
+        <article class="flex flex-col md:flex-row md:justify-around md:items-start w-full p-5 m-10 gap-10">
+            <article class="flex flex-col gap-3 items-start">
+                <img src="../images/vita_dent-transparent.png" class="h-14 cursor-pointer">
+                <h1 class="text-2xl text-white font-medium cursor-pointer font-[Poppins]">Vita Dent Ferizaj - Dental Studio</h1>
+                <h2 class="text-xl text-white font-medium cursor-pointer font-[Poppins]">Mustaf Goga, Ferizaj 70000</h2>
+            </article>
+            <article class="flex flex-col gap-3 items-start">
+                <h1 class="text-2xl text-white font-medium cursor-pointer font-[Poppins]">Orari i Punes</h1>
+                <h2 class="text-xl text-white font-medium cursor-pointer font-[Poppins]">E Hene - Premte <span>11:00 - 19:00</span></h2>
+                <h2 class="text-xl text-white font-medium cursor-pointer font-[Poppins]">E Shtune <span>11:00 - 19:00</span></h2>
+                <h2 class="text-xl text-white font-medium cursor-pointer font-[Poppins]">E Diel <span>Mbyllur</span></h2>
+            </article>
+            <article class="flex flex-col gap-3 items-start">
+                <h1 class="text-2xl text-white">Na ndiqni</h1>
+                <a href="https://www.facebook.com/vitadentks"><i class="fa-brands fa-facebook-f text-xl text-white"></i> <span class="text-xl text-white font-medium cursor-pointer font-[Poppins]">vitadentks</span></a>
+                <a href="https://www.instagram.com/vitadentks/"><i class="fa-brands fa-instagram text-xl text-white"></i> <span class="text-xl text-white font-medium cursor-pointer font-[Poppins]">vitadentks</span></a>
+            </article>
+            <article class="flex flex-col gap-3 items-start"> 
+                <h1 class="text-2xl text-white">Me shume</h1>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="../index.html" class="text-white font-medium cursor-pointer font-[Poppins]">Faqja Kryesore</a></li>
+                    <li><a href="about.html" class="text-white font-medium cursor-pointer font-[Poppins]">Rreth Nesh</a></li>
+                    <li><a href="contact.html" class="text-white font-medium cursor-pointer font-[Poppins]">Kontakti</a></li>
+                    <li><a href="services.html" class="text-white font-medium cursor-pointer font-[Poppins]">Sherbimet</a></li>
+                </ul>
+            </article>
+        </article>
+        <aside class="bg-cyan-400 w-full text-center p-4">
+            <p class="text-cyan-800 font-medium cursor-pointer font-[Poppins]">&copy; Vita Dent Ferizaj - Dental Studio 2026</p>
+        </aside>
+    </footer>
+    <script src="../js/script.js"></script>
+</body>
+</html>

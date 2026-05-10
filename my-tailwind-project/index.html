@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!--Poppins-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!--Inter-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/dist/output.css">
+</head>
+<body class="bg-slate-50">
+    <header class="bg-cyan-500 flex flex-row justify-around items-center">
+        <div class="p-2">
+            <img src="images/vita_dent-transparent.png" alt="vita dent logo" class="h-14 cursor-pointer">
+        </div>
+        <ul class="hidden md:flex md:flex-row gap-5 relative bg-cyan-500">
+            <li><a href="index.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Faqja Kryesore</a></li>
+            <li><a href="pages/about.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Rreth Nesh</a></li>
+            <li><a href="pages/contact.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Kontakti</a></li>
+            <li><a href="pages/services.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Sherbimet</a></li>
+        </ul>
+        <h1 class="block md:hidden text-white text-5xl rounded-2xl" id="btn">&#9776;</h1>
+    </header>
+    <ul class="hidden flex-col items-center justify-start md:hidden gap-5 relative pt-3 h-full bg-cyan-500 text-xl" id="menu">
+        <li><a href="index.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Faqja Kryesore</a></li>
+        <li><a href="pages/about.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Rreth Nesh</a></li>
+        <li><a href="pages/contact.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Kontakti</a></li>
+        <li><a href="pages/services.html" class="text-white font-semibold cursor-pointer font-[Poppins] relative after:absolute hover:after:w-full after:w-0 after:bg-cyan-600 after:content-[''] after:block after:h-1 after:rounded-md after:transition-all after:delay-150">Sherbimet</a></li>
+    </ul>
+    <section class="flex overflow-auto max-h-screen my-10 p-3 gap-1.5 md:grid md:grid-cols-3 md:grid-rows-2 md:gap-4 md:justify-center md:mx-18 md:mt-5 lg:mx-48 lg:mt-10">
+        <img src="images/hero-photo3.png" alt="hero section photo" class="rounded-xl md:col-start-1 md:col-end-2 md:row-start-1 md:row-end-2 md:rounded-xl">
+        <img src="images/hero-photo2.png" alt="hero section photo" class="rounded-xl md:col-start-1 md:col-end-2 md:row-start-2 md:row-end-3 md:rounded-xl">
+        <img src="images/hero-photo.png" alt="hero section photo" class="rounded-xl md:col-start-2 md:col-end-4 md:row-start-1 md:row-end-3 md:rounded-xl">
+    </section>
+
+    <section class="bg-cyan-500 p-10 flex flex-col justify-center items-center gap-4">
+        <h1 class="text-5xl font-semibold font-[Poppins] text-slate-50 p-2">Rreth Nesh</h1>
+        <p class="text-2xl w-full md:w-3/5 font-[Inter] text-slate-50 text-center">"Ordinanca jonë stomatologjike ofron kujdes profesional dhe modern për shëndetin oral të pacientëve tanë. Me një staf të kualifikuar dhe teknologji bashkëkohore, ne synojmë të krijojmë një ambient të sigurt, të pastër dhe komod për çdo vizitë. Shërbimet tona përfshijnë kontrolla dentare, estetikë dentare, pedodonci (stomatologji për fëmijë), ortodonci, implantologji dhe kujdes të përgjithshëm stomatologjik, duke ofruar trajtime të personalizuara për çdo grupmoshë."</p>
+    </section>
+
+    <section class="m-5 flex flex-col md:flex-row md:justify-center md:gap-20">
+        <article class="flex flex-col items-start justify-center gap-2">
+            <h1 class="text-4xl font-[Poppins] my-2 py-2 font-semibold">Disa nga sherbimet tona: </h1>
+            <ul class="flex flex-col gap-2 mb-2 pb-2" >
+                <li class="text-lg font-semibold font-[inter] text-cyan-500">Nxerrje me sprej dhe anestezion</li>
+                <li class="text-lg font-semibold font-[inter] text-cyan-500">Incizion</li>
+                <li class="text-lg font-semibold font-[inter] text-cyan-500">Proteze parciale, totale, skeletike</li>
+                <li class="text-lg font-semibold font-[inter] text-cyan-500">Porcelan metal, zirkon, full zirkon dhe E-max porcelan</li>
+                <li class="text-lg font-semibold font-[inter] text-cyan-500">Etj.</li>
+            </ul>
+            <button class="bg-cyan-500 p-3.5 rounded-xl hover:bg-cyan-400 transition-all ease-in-out delay-50"><a href="pages/services.html" class="text-white text-lg font-[Poppins] font-medium">Shiko me shume</a></button>
+        </article>
+        <article class="flex flex-col mt-10 gap-1.5 md:grid md:grid-cols-2 md:grid-rows-2 md:h-96 md:gap-4">
+            <img src="images/sherbimet-photo-1.png" alt="sherbimet" class="w-full h-full object-cover col-start-1 col-end-2 row-start-1 row-end-2 rounded-2xl">
+            <img src="images/sherbimet-photo-2.png" alt="sherbimet" class="w-full h-full object-cover col-start-1 col-end-2 row-start-2 row-end-3 rounded-2xl">
+            <img src="images/sherbimet-photo-3.png" alt="sherbimet" class="w-full h-full object-cover col-start-2 col-end-3 row-start-1 row-end-3 rounded-2xl">
+        </article>
+    </section>
+
+    <section class="bg-cyan-500 p-14 flex flex-col justify-center items-center gap-10">
+        <h1 class="text-5xl font-semibold font-[Poppins] text-slate-50 p-2">Ekipi Ynë</h1>
+        <section class="flex flex-col md:flex-row items-center justify-center gap-20">
+            <article class="flex flex-col border-4 border-slate-50 rounded-xl bg-slate-50">
+                <img src="images/dentist.png" alt="dentist" class="h-80 w-auto">
+                <h1 class="text-cyan-500 text-2xl p-2 text-center font-semibold font-[Poppins]">Dr. Spec. Tefik Halili</h1>
+            </article>
+            <article class="flex flex-col border-4 border-slate-50 rounded-xl bg-slate-50">
+                <img src="images/dentist.png" alt="dentist" class="h-80 w-auto">
+                <h1 class="text-cyan-500 text-2xl p-2 text-center font-semibold font-[Poppins]">Dr. Spec. Zgjim Halili</h1>
+            </article>
+       </section>
+    </section>
+
+    <section class="flex flex-col justify-center items-center gap-2">
+        <h1 class="text-5xl font-semibold font-[Poppins] text-cyan-500 p-2 mt-10">Punimet tona</h1>
+        <article class="flex flex-col justify-center items-center p-14 gap-2">
+            <div class="bg-cyan-500 flex flex-col lg:flex-row items-center rounded-xl overflow-hidden w-full min-h-80 mySlides">
+                <img src="images/punimet1.png" class="w-full lg:w-64 h-full  object-cover p-5">
+                
+                <div class="p-6 flex flex-col gap-4 flex-1">
+                    <h2 class="text-2xl text-white font-[Poppins]">
+                        Trajtimi ortodontik i kafshimit të hapur anterior
+                    </h2>
+
+                    <ul class="flex flex-col gap-2">
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Korrigjimi i kafshimit të thellë
+                        </li>
+
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Harmonizimi dhe rregullimi i harqeve dentare
+                        </li>
+
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Funksion i përmirësuar dhe estetikë natyrale
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-cyan-500 hidden flex-col lg:flex-row items-center rounded-xl overflow-hidden w-full min-h-80 mySlides">
+                <img src="images/punimet2.png" class="w-full lg:w-64 h-full  object-cover p-5">
+
+                <div class="p-6 flex flex-col gap-4 flex-1">
+                    <h2 class="text-2xl text-white font-[Poppins]">
+                        Trajtimi ortodontik i kafshimit të hapur anterior
+                    </h2>
+
+                    <ul class="flex flex-col gap-2">
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Nga mungesë kontakti frontal ➝ në okluzion funksional dhe buzëqeshje harmonike.
+                        </li>
+
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Rezultat estetik dhe stabil falë planifikimit të saktë ortodontik.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-cyan-500 hidden flex-col lg:flex-row items-center rounded-xl overflow-hidden w-full min-h-80 mySlides">
+                <img src="images/punimet3.png" class="w-full lg:w-64 h-full  object-cover p-5">
+
+                <div class="p-6 flex flex-col gap-4 flex-1">
+                    <h2 class="text-2xl text-white font-[Poppins]">
+                        Transformim total i buzëqeshjes
+                    </h2>
+
+                    <ul class="flex flex-col gap-2">
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Rehabilitimi i të dy nofullave me kurora full zirkon.
+                        </li>
+
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Kombinim perfekt i estetikës, qëndrueshmërisë dhe funksionalitetit.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-cyan-500 hidden flex-col lg:flex-row items-center rounded-xl overflow-hidden w-full min-h-80 mySlides">
+                <img src="images/punimet4.png" class="w-full lg:w-64 h-full object-cover p-5">
+
+                <div class="p-6 flex flex-col gap-4 flex-1">
+                    <h2 class="text-2xl text-white font-[Poppins]">
+                        Një udhëtim 2-vjeçar drejt buzëqeshjes së re!
+                    </h2>
+
+                    <ul class="flex flex-col gap-2">
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Ky rast ortodontik nisi më 12 qershor 2023.
+                        </li>
+
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Përfundoi me sukses në gusht 2025.
+                        </li>
+
+                        <li class="text-white text-xl font-[Inter]">
+                            <span class="text-cyan-300">✦</span>
+                            Okluzion funksional dhe buzëqeshje harmonike.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+             <div class="flex justify-center gap-8 mt-6">
+                <button onclick="plusSlides(-1)">
+                    <i class="fa-solid fa-angle-left text-6xl text-cyan-500 cursor-pointer"></i>
+                </button>
+                <button onclick="plusSlides(1)">
+                    <i class="fa-solid fa-angle-right text-6xl text-cyan-500 cursor-pointer"></i>
+                </button>
+            </div>
+        </div>
+        </article>
+    </section>
+    
+    <footer class="flex flex-col items-center justify-center bg-cyan-500">
+        <article class="flex flex-col md:flex-row md:justify-around md:items-start w-full p-5 m-10 gap-10">
+            <article class="flex flex-col gap-3 items-start">
+                <img src="images/vita_dent-transparent.png" class="h-14 cursor-pointer">
+                <h1 class="text-2xl text-white font-medium cursor-pointer font-[Poppins]">Vita Dent Ferizaj - Dental Studio</h1>
+                <h2 class="text-xl text-white font-medium cursor-pointer font-[Poppins]">Mustaf Goga, Ferizaj 70000</h2>
+            </article>
+            <article class="flex flex-col gap-3 items-start">
+                <h1 class="text-2xl text-white font-medium cursor-pointer font-[Poppins]">Orari i Punes</h1>
+                <h2 class="text-xl text-white font-medium cursor-pointer font-[Poppins]">E Hene - Premte <span>11:00 - 19:00</span></h2>
+                <h2 class="text-xl text-white font-medium cursor-pointer font-[Poppins]">E Shtune <span>11:00 - 19:00</span></h2>
+                <h2 class="text-xl text-white font-medium cursor-pointer font-[Poppins]">E Diel <span>Mbyllur</span></h2>
+            </article>
+            <article class="flex flex-col gap-3 items-start">
+                <h1 class="text-2xl text-white">Na ndiqni</h1>
+                <a href="https://www.facebook.com/vitadentks"><i class="fa-brands fa-facebook-f text-xl text-white"></i> <span class="text-xl text-white font-medium cursor-pointer font-[Poppins]">vitadentks</span></a>
+                <a href="https://www.instagram.com/vitadentks/"><i class="fa-brands fa-instagram text-xl text-white"></i> <span class="text-xl text-white font-medium cursor-pointer font-[Poppins]">vitadentks</span></a>
+            </article>
+            <article class="flex flex-col gap-3 items-start"> 
+                <h1 class="text-2xl text-white">Me shume</h1>
+                <ul class="flex flex-col gap-3">
+                    <li><a href="index.html" class="text-white font-medium cursor-pointer font-[Poppins]">Faqja Kryesore</a></li>
+                    <li><a href="pages/about.html" class="text-white font-medium cursor-pointer font-[Poppins]">Rreth Nesh</a></li>
+                    <li><a href="pages/contact.html" class="text-white font-medium cursor-pointer font-[Poppins]">Kontakti</a></li>
+                    <li><a href="pages/about.html" class="text-white font-medium cursor-pointer font-[Poppins]">Sherbimet</a></li>
+                </ul>
+            </article>
+        </article>
+        <aside class="bg-cyan-400 w-full text-center p-4">
+            <p class="text-cyan-800 font-medium cursor-pointer font-[Poppins]">&copy; Vita Dent Ferizaj - Dental Studio 2026</p>
+        </aside>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/slide.js"></script>
+</body>
+</html>
